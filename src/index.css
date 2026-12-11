@@ -1,0 +1,20 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --color-background: #FFFFFF;
+  --color-foreground: #16213E;
+  --color-primary: #1C3C8C;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #16213E;
+  --color-border: #D8E1EE;
+  --color-muted: #F6F8FC;
+  --color-muted-foreground: #52607A;
+}
+
+.tulasi-critter-footer .fcf-name,
+.tulasi-critter-footer .fcf-word {
+  font-family: var(--font-heading, 'Fraunces', Georgia, serif);
+  color: var(--plum, #142D6B);
+}
+
